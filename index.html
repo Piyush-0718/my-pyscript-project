@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3 - JavaScript & PyScript</title>
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Latest PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Assignment 3 - JavaScript & PyScript</h1>
+            <p>Faculty Profiles | Document Write | PyScript Calculator</p>
+        </header>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab(0)">Faculty Profiles</button>
+            <button class="tab-btn" onclick="showTab(1)">Document Write</button>
+            <button class="tab-btn" onclick="showTab(2)">PyScript Calculator</button>
+        </div>
+
+        <!-- Faculty Profiles -->
+        <div class="tab-content active" id="faculty-tab">
+            <h2>Faculty Profile Search</h2>
+            <p>Search for faculty members by name. Note: This is a demo with limited data.</p>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Enter faculty name...">
+                <button onclick="searchFaculty()"><i class="fas fa-search"></i> Search</button>
+            </div>
+            <div id="faculty-results">
+                <div class="no-results">Enter a name to search for faculty profiles</div>
+            </div>
+        </div>
+
+        <!-- Document Write -->
+        <div class="tab-content" id="document-tab">
+            <h2>Document Write Example</h2>
+            <p>This section demonstrates generating content using document.write() from an external JS file.</p>
+            <p><strong>Note:</strong> Clicking "Generate Page" will open a new page with the generated content.</p>
+            <button class="print-btn" onclick="generateContent()">Generate Page</button>
+        </div>
+
+        <!-- PyScript Calculator -->
+        <div class="tab-content" id="calculator-tab">
+            <h2>PyScript Addition Calculator</h2>
+            <div class="calculator">
+                <label>First Number:
+                    <input id="a" type="number" placeholder="Enter a number">
+                </label>
+                <label>Second Number:
+                    <input id="b" type="number" placeholder="Enter a number">
+                </label>
+                <button id="calculate-btn">Calculate Sum</button>
+                <div class="result">Result: <span id="py-result">-</span></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Assignment 3 - Faculty Profiles | Document Writing | PyScript Calculator</p>
+        </footer>
+    </div>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+
+    <!-- External PyScript -->
+    <py-script src="pyscript_calc.py"></py-script>
+</body>
+</html>
